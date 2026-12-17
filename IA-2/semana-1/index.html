@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styel.css">
+    <title>Document</title>
+  </head>
+  <body>
+    <main class="asistente">
+  <header>
+    <h1>Asistente del clan</h1>
+    <p class="aviso">Mensajes generados por una Inteligencia Artificial, verifique información importante</p>
+    <!-- 1. Un aviso de límites: <p class="aviso">…</p> -->
+  </header>
+
+  <section class="chat">
+    <div class="mensaje usuario">
+      <p>Hola ¿Dónde puedo comprar hamburguesas?</p>
+    </div>
+    <!-- 2. Un mensaje del coder: <div class="mensaje usuario">…</div> -->
+    <div class="mensaje asistente">
+      <p>Hola, claro que si: Puedes comprar tu hamburguesa en Tierra Querida</p>
+      <p class="fuente">Fuente: <a href="#">Página oficial del restaurante</a></p>
+    </div>
+    <!-- 3. La respuesta: <div class="mensaje asistente">…<p class="fuente">Fuente: <a href="#">…</a></p></div> -->
+    <div class="mensaje asistente error">
+      <p>No dispongo de la respuesta a esa pregunta, pero puedo proporcionarte el contacto del restaurante si quieres</p>  
+    </div>
+    <!-- 4. Un error o un «no sé»: <div class="mensaje asistente error">…</div> -->
+  </section>
+  <form>
+    <input placeholder="Escribe aquí"></input>
+    <button type="send">Enviar</button>
+  </form>
+  <!-- 5. Un formulario con un campo para la pregunta y un botón para enviar -->
+  <a class="humano" href="#">Hablar con un coach</a>
+  <!-- 6. La salida a una persona: <a class="humano" href="#">Hablar con un coach</a> -->
+</main>
+  </body>
+</html>
