@@ -1,0 +1,19 @@
+Sitio Web Hecho con IA: https://screenshot-to-screen-gallery.lovable.app/
+
+Prompt:
+
+contexto:
+
+    ¿Qué tipo de negocio es?
+
+    Una cafetería de especialidad moderna (no una tienda de barrio tradicional). Está enfocada en ofrecer café de origen (como nuestro Café Especial Huila), métodos de extracción artesanales y bebidas preparadas al momento con un estándar de calidad muy alto.
+
+    ¿Quién es nuestro cliente objetivo (Target)?
+
+        Amantes del buen café y conocedores que valoran el origen del grano, la frescura y la precisión en la molienda.
+
+        Consumidores de estilo de vida urbano que buscan un espacio estético, cálido y rápido para trabajar, reunirse o comprar café de alta gama.
+
+    ¿Por qué importa nuestro software aquí?
+
+    Porque a diferencia de una tienda tradicional que vende café industrial empacado, una cafetería de especialidad maneja procesos complejos: calibración constante de molinos (que genera mermas), control estricto de inventario de insumos delicados (lácteos, granos finos), comandas por zonas (barra, mesas, terraza) y un cuadre de caja milimétrico. BarraFácil resuelve exactamente toda esa operación en tiempo real.
